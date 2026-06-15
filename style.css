@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0a0a0a;
+    color: white;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #ff4d1a;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ff4d1a;
+}
+
+/* HERO */
+
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    background: linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.9)
+    ),
+    url('https://cdn.prod.website-files.com/5edf7b44b7a4f6000913a233/685994b91bf9182d355531b2_tipos-de-sushi.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.btn {
+    background: #ff4d1a;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #ff2e00;
+}
+
+/* CARDÁPIO */
+
+.combos {
+    padding: 50px;
+    text-align: center;
+}
+
+.subtitulo {
+    margin: 60px 0 20px;
+    color: #ff4d1a;
+}
+
+/* CONTAINER DOS CARDS */
+
+.combo-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 300px));
+    justify-content: center;
+    gap: 30px;
+}
+
+/* CARD */
+
+.combo-card {
+    background: #111;
+    padding: 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+    width: 100%;
+    max-width: 300px;
+}
+
+.combo-card:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGEM */
+
+.combo-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* TEXTO */
+
+.combo-card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.combo-card p {
+    color: #aaa;
+    margin: 10px 0;
+    min-height: 50px;
+}
+
+.preco {
+    color: #ff4d1a;
+    font-size: 28px;
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body{
+    background: #000;
+    color: white;
+  }
+
+  /* TOPO */
+  .topo{
+    background: #8b0000;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  }
+
+  .topo h1{
+    font-size: 40px;
+    color: white;
+  }
+
+  .topo p{
+    color: #ddd;
+    margin-top: 8px;
+  }
+
+  /* CONTATO */
+  .contato{
+    width: 90%;
+    max-width: 900px;
+    margin: 60px auto;
+    background: #111;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.2);
+  }
+
+  .contato h2{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 15px;
+  }
+
+  .linha{
+    width: 120px;
+    height: 4px;
+    background: #ff4500;
+    margin: 0 auto 40px auto;
+    border-radius: 10px;
+  }
+
+  .info{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .card{
+    background: #1b1b1b;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+  }
+
+  .card:hover{
+    transform: translateY(-5px);
+    border: 1px solid #ff4500;
+  }
+
+  .card h3{
+    color: #ff4500;
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+
+  .card p{
+    font-size: 18px;
+    color: #ddd;
+    line-height: 1.5;
+  }
+
+  .botao{
+    text-align: center;
+    margin-top: 40px;
+  }
+
+  .botao a{
+    text-decoration: none;
+    background: #ff4500;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .botao a:hover{
+    background: #ff2200;
+  }
+
+  /* RESPONSIVO */
+  @media(max-width: 700px){
+
+    .topo h1{
+      font-size: 30px;
+    }
+
+    .contato h2{
+      font-size: 30px;
+    }
+
+    .card h3{
+      font-size: 20px;
+    }
+
+    .card p{
+      font-size: 16px;
+    }
+
+  }
+
+  

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - SmartSushi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function adicionarSacola(nome, preco){
+
+    let sacola = JSON.parse(localStorage.getItem('sacola')) || [];
+
+    sacola.push({
+        nome: nome,
+        preco: preco
+    });
+
+    localStorage.setItem('sacola', JSON.stringify(sacola));
+
+    window.location.href = "sacola.html";
+}
+</script>
+<body>
+
+<header class="header">
+    <h1 class="logo">SmartSushi</h1>
+    <nav>
+        <a href="index.html">Início</a>
+
+
+        <a href="contato.html"> Contato</a>
+        <a href="sacola.html"> Sacola</a>
+
+    </nav>
+</header>
+
+<section class="combos">
+    <h2>Cardápio</h2>
+
+    <!-- COMBOS SMART -->
+    <h2 class="subtitulo">Combos Smart</h2>
+    <div class="combo-container">
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792099/89bd8d89Combo_Smart_1_-_2.jpg" alt="">
+            <h3>Combo Smart 1</h3>
+            <p> 1 Temaki Tradicional + 6 Hot Rolls </p>
+            <span class="preco">R$ 34,90</span>
+            <button class="btn-sacola"
+onclick="adicionarSacola('Combo Smart 1', 34.90)">
+Adicionar à Sacola
+</button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792100/7aeba988Combo_Smart_2_-_1.jpg" alt="">
+            <h3>Combo Smart 2</h3>
+            <p>1 Temaki Tradicional + 12 Hot Rolls</p>
+            <span class="preco">R$ 49,90</span>
+            <button class="btn-sacola"
+onclick="adicionarSacola('Combo Smart 1', 34.90)">
+Adicionar à Sacola
+</button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792101/6442b1b1Combo_Smart_3_-_1.jpg" alt="">
+            <h3>Combo Smart 3</h3>
+            <p>2 Temakis + 12 Hot Rolls</p>
+            <span class="preco">R$ 67,90</span>
+            <button class="btn-sacola"
+        onclick="adicionarSacola('Combo Smart 1', 34.90)">
+        Adicionar à Sacola
+        </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792102/028f23a8Combo_Smart_4_-_1.jpg" alt="">
+            <h3>Combo Smart 4</h3>
+            <p>2 Temakis + 24 Hot Rolls</p>
+            <span class="preco">R$ 89,90</span>
+            <button class="btn-sacola"
+        onclick="adicionarSacola('Combo Smart 1', 34.90)">
+        Adicionar à Sacola
+            </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792103/afe3f196Combo_Smart_5_com_sushi_1.jpg" alt="">
+            <h3>Combo Smart 5</h3>
+            <p>10 Sushis ou 10 Uramakis de Salmão + 5 Joys + 5 Niguiris</p>
+            <span class="preco">R$ 59,90</span>
+            <button class="btn-sacola"
+        onclick="adicionarSacola('Combo Smart 1', 34.90)">
+        Adicionar à Sacola
+        </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792104/1e66257fCombo_Smart_6_com_Sushi_1.jpg" alt="">
+            <h3>Combo Smart 6</h3>
+            <p>10 Sushis ou 10 Uramakis de Salmão + 5 Joys + 5 Niguiris + 5 Sashimis</p>
+            <span class="preco">R$ 69,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+        </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792105/032984d3Combo_Smart_7_-_1.jpg" alt="">
+            <h3>Combo Smart 7</h3>
+            <p>Tradicional + Doritos + Geleia</p>
+            <span class="preco">R$ 67,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+        </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792106/575fe2f5Combo_Smart_8_-_1.jpg" alt="">
+            <h3>Combo 8</h3>
+            <p>3 Combo Smart 8
+                1 Smart Temaki Tradicional + 1 Smart Temaki Doritos + 1 Smart Temaki Frito</p>
+            <span class="preco">R$ 64,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+        </button>
+        </div>
+
+    </div>
+
+
+
+    <!-- FRITOS -->
+    <h2 class="subtitulo">Combos Fritos</h2>
+    <div class="combo-container">
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792107/cf8300c1Combo_Smart_1_Frito_1.jpg" alt="">
+            <h3>Fritinho 1</h3>
+            <p>Temaki roll  + 6 Hot Rolls</p>
+            <span class="preco">R$ 36,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+        </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792108/5e17c8ffCombo_Smart_2_Frito_-_1.jpg" alt="">
+            <h3>Fritinho 2</h3>
+            <p>Temaki roll + 12 Hot Rolls</p>
+            <span class="preco">R$ 51,90</span
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+            </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792109/b5e46233Combo_Smart_3_Frito_1.jpg" alt="">
+            <h3>Fritinho 3</h3>
+            <p>2 Temakis rolls + 12 Hot Rolls</p>
+            <span class="preco">R$ 69,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+            </button>
+        </div>
+
+        <div class="combo-card">
+            <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792110/8a551259Combo_Smart_4_Frito_1.jpg" alt="">
+            <h3>Fritinho 4</h3>
+            <p>2 Temakis rolls + 24 Hot Rolls</p>
+            <span class="preco">R$ 92,90</span>
+            <button class="btn-sacola"
+            onclick="adicionarSacola('Combo Smart 1', 34.90)">
+            Adicionar à Sacola
+            </button>
+        </div>
+
+
+ <div class="combo-card">
+
+    <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792056/2a0cb7b4Temaki_Tradicional_1.jpg" alt="Temaki Tradicional">
+
+    <h3>Smart Temaki Tradicional</h3>
+
+    <span class="preco">A partir de R$ 27,90</span>
+
+    <button class="btn-sacola"
+    onclick="adicionarSacola('Smart Temaki Tradicional', 27.90)">
+        Adicionar à Sacola
+    </button>
+
+</div>  
+
+ <div class="combo-card">
+
+    <img src="https://storage.googleapis.com/prod-cardapio-web/uploads/item/image/2792057/33472af9Dois_Temakis_de_Salm%C3%A3o_Grelhado_1.jpg" alt="Temaki Grelhado">
+
+    <h3>Smart Temaki Grelhado</h3>
+    <p Nori, arroz, blend de salmão grelhado com cream cheese e cebolinha 
+    <span class="preco">A partir de R$ 27,90</span>
+
+    <button class="btn-sacola"
+    onclick="adicionarSacola('Smart Temaki Grelhado', 27.90)">
+        Adicionar à Sacola
+    </button>
+
+</div>  
